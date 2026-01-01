@@ -1,0 +1,12 @@
+hamidbahranizadeh:
+vless://621618f0-ad0a-44b1-b1f2-2778256fcc5b@104.18.26.90:443?path=ws&security=tls&encryption=none&host=sahar.hamidbahrani39.workers.dev&fp=chrome&type=ws&sni=sahar.hamidbahrani39.workers.dev#sahar%201
+
+vless://621618f0-ad0a-44b1-b1f2-2778256fcc5b@104.16.196.75:443?path=ws&security=tls&encryption=none&host=sahar.hamidbahrani39.workers.dev&fp=chrome&type=ws&sni=sahar.hamidbahrani39.workers.dev#sahar%202
+
+vless://621618f0-ad0a-44b1-b1f2-2778256fcc5b@www.speedtest.net:443?path=ws&security=tls&encryption=none&host=sahar.hamidbahrani39.workers.dev&fp=chrome&type=ws&sni=sahar.hamidbahrani39.workers.dev#sahar%203
+
+vless://621618f0-ad0a-44b1-b1f2-2778256fcc5b@104.18.26.90:80?path=ws&security=none&encryption=none&host=sahar.hamidbahrani39.workers.dev&fp=chrome&type=ws&sni=sahar.hamidbahrani39.workers.dev#sahar%201%20port%2080
+
+vless://621618f0-ad0a-44b1-b1f2-2778256fcc5b@104.16.196.75:80?path=ws&security=none&encryption=none&host=sahar.hamidbahrani39.workers.dev&fp=chrome&type=ws&sni=sahar.hamidbahrani39.workers.dev#sahar%202%20port%2080
+
+vless://621618f0-ad0a-44b1-b1f2-2778256fcc5b@www.speedtest.net:80?path=ws&security=none&encryption=none&host=sahar.hamidbahrani39.workers.dev&fp=chrome&type=ws&sni=sahar.hamidbahrani39.workers.dev#sahar%203%20port%2080
